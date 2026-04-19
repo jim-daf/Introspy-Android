@@ -1,5 +1,6 @@
 package com.introspy.hooks;
 import com.introspy.core.IntroHook;
+import android.annotation.SuppressLint;
 
 //setPluginState(WebSettings.PluginState state) 
 // with android.webkit.WebSettings.PluginState.ON
@@ -20,6 +21,7 @@ class Intro_WEBVIEW_SET extends IntroHook {
 	}
 }
 
+@SuppressLint("AddJavascriptInterface")
 // addJavascriptInterface(Object object, String name)
 class Intro_WEBVIEW_JS_BRIDGE extends IntroHook { 
 	public void execute(Object... args) {
